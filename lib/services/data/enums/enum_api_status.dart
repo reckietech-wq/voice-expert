@@ -1,0 +1,1 @@
+enum EnumApiStatus { success, error }

@@ -1,0 +1,1 @@
+enum EnumApiTypes { get, post }
